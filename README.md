@@ -24,6 +24,16 @@ Built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**, and deployed se
 
 ---
 
+## 🧠 Features
+
+- ⚡️ Optimized performance using Next.js 14 App Router  
+- 🎨 Modern and minimal Tailwind UI  
+- 📱 Fully responsive design  
+- 🔍 SEO-friendly structure  
+- 🧩 Modular components for easy scalability  
+
+---
+
 ## 🗂️ Project Structure
 
 ```bash
@@ -42,6 +52,7 @@ Built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**, and deployed se
 ├── package.json
 ├── tailwind.config.js
 └── README.md
+```
 
 ---
 
