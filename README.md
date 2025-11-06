@@ -1,24 +1,55 @@
-# Imam Fachrul Razi - Simple Portfolio (Next.js + Tailwind + Markdown)
+# 💼 Imam Fachrul Razi — Simple Portfolio
 
-Template: Dark Sleek personal portfolio (static Markdown projects).
+Welcome to the source code of my personal portfolio website — [**imamfrazi.id**](https://imamfrazi.id).  
+This website showcases my work, professional background, and selected projects as a **Project Manager** in the IT & digital sector.
 
-## Quick Start
+Built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**, and deployed seamlessly via **Vercel**.
 
-1. Install dependencies
+---
+
+## 🌐 Live Preview
+👉 **[imamfrazi.id](https://imamfrazi.id)**
+
+---
+
+## 🧩 Tech Stack
+
+| Category | Tools / Frameworks |
+|-----------|-------------------|
+| **Frontend** | [Next.js](https://nextjs.org/), [React](https://react.dev/), [TypeScript](https://www.typescriptlang.org/) |
+| **Styling** | [Tailwind CSS](https://tailwindcss.com/), CSS Modules |
+| **Deployment** | [Vercel](https://vercel.com/) |
+| **Version Control** | [GitHub](https://github.com/) |
+| **Icons & UI** | [Lucide Icons](https://lucide.dev/), [shadcn/ui](https://ui.shadcn.com/) |
+
+---
+
+## 🗂️ Project Structure
+
 ```bash
-npm install
-```
+.
+├── public/               # Static assets (images, icons, etc.)
+├── src/
+│   ├── app/              # App Router (Next.js 14+)
+│   │   ├── layout.tsx    # Root layout
+│   │   ├── page.tsx      # Homepage
+│   │   └── projects/     # Project detail pages
+│   ├── components/       # Reusable React components
+│   ├── data/             # Project data (JSON / TS)
+│   ├── lib/              # Helper functions or utilities
+│   └── styles/           # Tailwind base & custom CSS
+├── .env.local.example    # Example environment config
+├── package.json
+├── tailwind.config.js
+└── README.md
 
-2. Run dev
-```bash
-npm run dev
-```
+---
 
-3. Build
-```bash
-npm run build
-npm start
-```
+## 🧑‍💻 Author
 
-Replace `public/images/avatar.jpg` and edit `/projects/*.md` to update content. Deploy to Vercel by uploading the zip or connecting a GitHub repo.
-# personal_website
+**Imam Fachrul Razi**  
+📍 Indonesia  
+🔗 [imamfrazi.id](https://imamfrazi.id)  
+✉️ [contact@imamfrazi.id](mailto:contact@imamfrazi.id)
+
+---
