@@ -13,7 +13,7 @@ export default function Contact() {
         <button type="submit" className="btn btn-accent">Send Message</button>
       </form>
 
-      {/* <p className="mt-6 text-sm text-gray-500">Or email: <a href="mailto:youremail@domain.com">youremail@domain.com</a></p> */}
+      <p className="mt-6 text-sm text-gray-500">Or email: <a href="mailto:imamfachrulrazi@gmail.com">imamfachrulrazi@gmail.com</a></p>
     </div>
   );
 }

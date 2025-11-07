@@ -17,8 +17,8 @@ export default function Home({ projects }: Props) {
             Turning Ideas Into Digital Impact
           </h1>
           <p className="mt-4 text-gray-300 max-w-xl">
-            I’m <strong>Imam Fachrul Razi</strong> — Project Manager & Digital Product Leader.
-            Building impactful digital products with an Agile mindset.
+            I’m <strong>Imam Fachrul Razi</strong> — Project Manager & Digital Product Enthusiast.
+            Building impactful digital products that works, scales, and matters.
           </p>
 
           <div className="mt-6 flex gap-3">

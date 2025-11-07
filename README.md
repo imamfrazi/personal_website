@@ -61,6 +61,7 @@ Built with **Next.js 14**, **TypeScript**, and **Tailwind CSS**, and deployed se
 **Imam Fachrul Razi**  
 📍 Indonesia  
 🔗 [imamfrazi.id](https://imamfrazi.id)  
-✉️ [contact@imamfrazi.id](mailto:contact@imamfrazi.id)
+✉️  [contact@imamfrazi.id](mailto:imamfachrulrazi@gmail.com)
+👨‍💻 [Linkedin](linkedin.com/in/imamfrazi)
 
 ---
