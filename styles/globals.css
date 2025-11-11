@@ -27,3 +27,7 @@ a { @apply text-primary hover:underline; }
   color: #061123;
   box-shadow: 0 6px 18px rgba(59,130,246,0.12);
 }
+
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

@@ -1,36 +1,34 @@
 import React, { useEffect, useState } from 'react';
 
 export default function ThemeToggle() {
+  const [theme, setTheme] = useState<'dark' | 'light'>('dark');
   const [mounted, setMounted] = useState(false);
-  const [theme, setTheme] = useState<'dark'|'light'>('dark');
 
+  // Saat mount: baca theme dari localStorage
   useEffect(() => {
+    const savedTheme = localStorage.getItem('theme') as 'dark' | 'light' | null;
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    const initialTheme = savedTheme || (prefersDark ? 'dark' : 'light');
+    setTheme(initialTheme);
+    document.documentElement.classList.toggle('dark', initialTheme === 'dark');
     setMounted(true);
-    const saved = typeof window !== 'undefined' ? localStorage.getItem('theme') : null;
-    if (saved === 'light') {
-      document.documentElement.classList.remove('dark');
-      setTheme('light');
-    } else {
-      document.documentElement.classList.add('dark');
-      setTheme('dark');
-    }
   }, []);
 
-  const toggle = () => {
-    if (theme === 'dark') {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme','light');
-      setTheme('light');
-    } else {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme','dark');
-      setTheme('dark');
-    }
-  }
+  const toggleTheme = () => {
+    const newTheme = theme === 'dark' ? 'light' : 'dark';
+    setTheme(newTheme);
+    document.documentElement.classList.toggle('dark', newTheme === 'dark');
+    localStorage.setItem('theme', newTheme);
+  };
 
   if (!mounted) return null;
+
   return (
-    <button onClick={toggle} className="p-2 rounded-md bg-gray-800/30 hover:bg-gray-700/40">
+    <button
+      onClick={toggleTheme}
+      className="p-2 rounded-md bg-gray-800/30 hover:bg-gray-700/40 transition"
+      aria-label="Toggle theme"
+    >
       {theme === 'dark' ? '🌙' : '☀️'}
     </button>
   );
